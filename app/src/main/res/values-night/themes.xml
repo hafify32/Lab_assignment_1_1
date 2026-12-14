@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Light theme only, so the app never turns dark -->
+    <style name="Base.Theme.Lab_assignment_1" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">#00695C</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="android:windowBackground">#F1F8F6</item>
+    </style>
+
+    <style name="Theme.Lab_assignment_1" parent="Base.Theme.Lab_assignment_1" />
+</resources>
